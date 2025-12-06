@@ -1,0 +1,42 @@
+
+ main{
+        background-image: linear-gradient(to bottom, #891616,#1a1616);
+        margin: 0;
+        height: 100%;
+        width: 100%;
+        padding: .1em 0;
+    }
+    form{
+        display: block;
+        border: 1px solid black;
+        border-radius: 20px;
+        padding: .2em 2.5em;
+        transform: translateY(-5em);
+        backdrop-filter: blur(5px);
+        height: 34rem;
+        width: 34rem;
+        margin: 8em auto;
+    }
+    .fool{
+        display: none;
+    }
+
+    .emo-row{
+        display: flex;
+        font-size: 3rem;
+    }
+    .emo-row a{
+        text-decoration: none;
+        transition: transform 1s ease;
+    }
+    .emo-row span:hover{
+        transform: scale(1.2);
+    }
+    button a{
+        color: white;
+        text-decoration: none;
+    }
+    .main{
+        display: block;
+        margin: auto;
+    }
